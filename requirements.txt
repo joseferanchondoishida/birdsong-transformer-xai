@@ -1,0 +1,13 @@
+# Initial dependency list; exact versions are not fully recovered.
+transformers==4.44.2
+torch
+accelerate
+numpy
+pandas
+matplotlib
+librosa
+scikit-learn
+audiomentations
+joblib
+tqdm
+ipykernel
